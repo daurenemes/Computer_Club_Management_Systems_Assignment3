@@ -134,7 +134,6 @@ The database is implemented using **PostgreSQL** and defined in `schema.sql`.
 
 ```sql
 INSERT INTO accounts VALUES (1, 'Dauren', 'Alaukhan', 'password');
-INSERT INTO balance VALUES (1, 0);
 INSERT INTO computers VALUES (1, 'F'), (2, 'F'), (3, 'O');
 ```
 
